@@ -165,11 +165,8 @@ ECom-Sentiment/
 │   ├── package.json
 │   └── vite.config.js
 ├── docker/
-│   └── docker-compose.yaml      # MySQL 8 service
-└── docs/
-    ├── requirements.txt
-    ├── project_documentation.md
-    └── project说明文档.md
+   └── docker-compose.yaml      # MySQL 8 service
+
 ```
 
 ---
