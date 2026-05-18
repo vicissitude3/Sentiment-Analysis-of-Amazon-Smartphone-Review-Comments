@@ -99,10 +99,8 @@ ECom-Sentiment/
 │   ├── package.json
 │   └── vite.config.js
 ├── docker/
-│   └── docker-compose.yaml      # MySQL 8 服务
-└── docs/
-    ├── 需求文档.txt
-    └── 项目说明文档.md
+   └── docker-compose.yaml      # MySQL 8 服务
+
 ```
 
 ---
