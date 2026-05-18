@@ -1,0 +1,25 @@
+services:
+  mysql:
+    image: mysql:8.0.45
+    container_name: ecom-sentiment-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ecom_sentiment
+      MYSQL_USER: ecom_user
+      MYSQL_PASSWORD: ecom_password
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - ecom_sentiment_net
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+
+volumes:
+  mysql_data:
+
+networks:
+  ecom_sentiment_net:
